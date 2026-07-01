@@ -131,5 +131,4 @@ Contributions are welcome.
 3. Add/modify tests
 4. Open a pull request with a clear description of performance impact
 
-## License
-Add your project license here (e.g., MIT, Apache-2.0, GPL-3.0).
+
